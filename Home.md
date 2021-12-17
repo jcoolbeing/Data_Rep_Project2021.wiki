@@ -1,0 +1,2 @@
+Welcome to the Data_Rep_Project2021 wiki!
+The app lets you view journal entries that you have entered in the past.  If you would like to enter a new entry you must click on the new entry button on the top center of the app.  This will take you to the entry screen where you can enter the title and the entry itself.  At this point you have the option to go back to he home screen or cancel any text that you decide to not save. Also to keep a eye on time we have placed a time display at the bottom for user convenience.
